@@ -1,0 +1,16 @@
+{
+  "versao": "0.2.26",
+  "publicadaEm": "2026-12-24",
+  "novidades": [
+    "Banho e tosa renovado: agenda com calendário, foto do pet, pacotes de banho, horário fixo e vacinas",
+    "Fotos de antes e depois do banho para mandar ao tutor. O sistema apaga sozinho depois de 30 dias",
+    "Ao receber o banho, você escolhe se quer emitir a nota de serviço",
+    "Mensalidades renovadas: escolha quando a nota sai, a frequência, o reajuste e o lembrete por e-mail",
+    "Devolução ao fornecedor com o ICMS e o IPI lidos do XML da compra",
+    "Nota de serviço sem resposta: o sistema pergunta ao Portal antes de emitir outra. Se você usa outro programa para emitir notas, ele pode perguntar sobre notas que saíram por lá",
+    "Os anexos (fotos e comprovantes) agora têm limite de 250 MB. Se a loja tiver muitos, remova os que não usa mais"
+  ],
+  "pacote": "MeuComercio-0.2.26.exe",
+  "sha256": "0313cfa969a76116c4d7be3f969b753d1faa7e3aeb729b36dd08a8bf515cf588",
+  "assinatura": "KWoaO5utO+V4IU/mX4lmLGhyCFQm+lOeeWQZiBUNRk8ql86EKDCV90b4syXyYZBOkLoA3SL4FRgysCMfyGSBAw=="
+}
